@@ -1,2 +1,8 @@
 # Project exclude paths
 /target/
+dados.csv/genome-scores.csv
+   dados.csv/genome-tags.csv
+   dados.csv/links.csv
+   dados.csv/movies.csv
+   dados.csv/ratings.csv
+   dados.csv/tags.csv
